@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=BBH+Sans+Bartle&display=swap');
+
+/*reset básico*/
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: "BBH Sans Bartle", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+}
+/* fundo da página*/
+body{
+    background: #3F5EFB;
+    background: radial-gradient(circle, rgba(63, 94, 251, 1) 0%, rgba(252, 70, 107, 1) 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+/* caixa da calculadora*/
+.calculadora{
+    background-color: #3c018a;
+    padding: 25px;
+    border-radius: 20px;
+    width: 420px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.82);
+    display: flex;
+    flex-direction: column;
+    gap: 20px; /* espaçamento entre os itens */
+}
+/* tela: resultado*/
+#tela{
+    width: 100%;
+    height: 60px;
+    font-size: 28px;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    background-color: #d5b4ff;
+    color: black;
+    text-align: right;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.5) /* "box-shadow" coloca sombra e o "inset" da profundidade*/
+    }
+ /* botoes: os numeros*/
+.botoes{
+    display: flex;
+    flex-direction: column; /*altera a direção*/
+    gap: 15px;
+}
+/* ativa o display flez na linha de botoes */
+.linha-botoes{
+    display: flex;
+    gap: 15px;
+}
+/*  mexendo nos botoes*/
+button{
+    padding: 20px;
+    font-size: 20px;
+    border: none;
+    border-radius: 12px;
+    background-color: #d5b4ff;
+    color: rgb(14, 0, 63);  
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.700); /*sombra*/
+    cursor: pointer; /* muda o tipo do cursor*/
+    transition: all 0.3s ease;
+    flex: 1; /*adapta ao tamanho do flex*/
+}
+/* adiciona uma transição qnd o mouse estiver em cima*/
+button:hover{ /*"hover" pra qnd o mouse estiver em cima*/ 
+    background-color: aqua  ;
+    transform: translateY(5px); /*faz os botoes desloca o item para alguma direçao "Y" pula e o "X" vai pro lado*/
+}
+/* adiciona uma transição qnd for ativado*/
+button:active{  /* "active" pra qnd estiver ativado*/
+    transform: scale(0.97); /*faz o item pular*/
+}
+/* muda a cor da caixa e dos itens*/
+.operador{ 
+    background-color: aqua;
+    color: #012bff  ;
+}
+
+.operador:hover{ /*"hover" pra qnd o mouse estiver em cima*/
+    background-color: #8831fa;
+}
+/* muda a cor do fundo do botao de limpar "C" e a cor */
+.botao-limpar{
+    background-color: rgb(2, 0, 117);
+    color: #ffffff;
+}
+/*transição do botao de limpar "C"*/
+.botao-limpar:hover{
+    background-color: rgb(202, 4, 252);
+}
+/*muda a cor do fundo do "DEL" e a cor*/
+.del{   
+    background-color: rgba(252, 70, 107, 1);
+    color: aliceblue;
+}
+/*deixa a caixa do "botao-zero" ocupando mais espaço*/
+.botao-zero{
+    flex: 2;
+}
+
